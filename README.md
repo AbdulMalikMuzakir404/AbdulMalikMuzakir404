@@ -1,20 +1,91 @@
-# 💫 Hai I'm Abdul Malik Muzakir:
-I am a software engineer with almost two years of experience, specializing in back-end and mobile development using technologies such as NestJS and Laravel. I am also skilled in front-end development with
-frameworks like Vue.js and Next.js,and I have experience building mobile applications using Flutter<br><br> Programming is not just a profession for me—it’s a passion. I am a quick learner who adheres to best practices, consistently delivering high-quality solutions efficiently and on time.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=180&section=header&text=Abdul%20Malik%20Muzakir&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%40%20MrScraper&descAlignY=58&descSize=18" alt="Abdul Malik Muzakir, Software Engineer at MrScraper" width="100%"/>
+</p>
 
+<p align="center">
+  <a href="https://www.abdulmalikmuzakir.my.id">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=0EA5E9&center=true&vCenter=true&width=560&lines=Backend+%C2%B7+Mobile+%C2%B7+Frontend;NestJS+%C2%B7+Laravel+%C2%B7+Flutter+%C2%B7+Vue;Building+tools+people+actually+use" alt="Backend, mobile and frontend engineer"/>
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abdul.malik.muzakir) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdul-malik-muzakir-aba30a343) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Abdul-Malik-Muzakir) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/27189077) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdulmalikmuzakir55@gmail.com) 
+<p align="center">
+  <a href="https://www.abdulmalikmuzakir.my.id"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/abdul-malik-muzakir-aba30a343"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:abdulmalikmuzakir55@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://stackoverflow.com/users/27189077"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+  <a href="https://instagram.com/abdul.malik.muzakir"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://quora.com/profile/Abdul-Malik-Muzakir"><img src="https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Quora"/></a>
+</p>
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+---
 
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=AbdulMalikMuzakir404&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulMalikMuzakir404&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### 👋 About me
 
-## 📊 WakaTime Coding Stats
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></p>
+I'm a software engineer from **Indonesia** 🇮🇩, currently at **MrScraper**. I work mostly on the **back end** (NestJS, Laravel) and **mobile** (Flutter), and I also build front ends with **Vue/Nuxt** and **Next.js**.
+
+- 🔭 Currently building **[Meeting Copilot](https://github.com/AbdulMalikMuzakir404/meeting-copilot)**, a desktop assistant for live meetings
+- 🌱 Into data pipelines, scraping, event-driven systems and AI tooling
+- ⚡ For me programming is a passion as well as a job. I care about clean code and shipping on time
+
+---
+
+### 🚀 Featured
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/AbdulMalikMuzakir404/meeting-copilot">🎙️ Meeting Copilot</a></h4>
+      Desktop copilot for live meetings: hold a key and get answers from your own documents. On-device Whisper speech-to-text, Claude/OpenAI answers, meeting recording and summaries.
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=tauri,py,ts" height="28" alt="Tauri, Python, TypeScript"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.abdulmalikmuzakir.my.id">🌐 Portfolio</a></h4>
+      My personal site with projects, experience and contact details.
+      <a href="https://github.com/AbdulMalikMuzakir404/portfolio">Source</a>.
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind" height="28" alt="TypeScript, React, Next.js, Tailwind"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech stack
+
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,php,dart,py,kotlin,bash" height="36" alt="TypeScript, JavaScript, PHP, Dart, Python, Kotlin, Bash"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,bun,laravel,kafka" height="36" alt="NestJS, Node.js, Express, Bun, Laravel, Kafka"/> |
+| **Frontend & mobile** | <img src="https://skillicons.dev/icons?i=vue,nuxtjs,nextjs,react,tailwind,flutter" height="36" alt="Vue, Nuxt, Next.js, React, Tailwind, Flutter"/> |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prisma,sqlite,firebase" height="36" alt="PostgreSQL, MySQL, Redis, Prisma, SQLite, Firebase"/> |
+| **Infra & tools** | <img src="https://skillicons.dev/icons?i=nginx,vercel,linux,figma" height="36" alt="Nginx, Vercel, Linux, Figma"/> |
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AbdulMalikMuzakir404&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark&bg_color=00000000"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdulMalikMuzakir404&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulMalikMuzakir404&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulMalikMuzakir404&layout=compact&hide_border=true&bg_color=00000000" alt="Top languages"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AbdulMalikMuzakir404&hide_border=true&theme=github-dark-blue&background=00000000"/>
+    <img src="https://streak-stats.demolab.com?user=AbdulMalikMuzakir404&hide_border=true&background=00000000" alt="GitHub streak"/>
+  </picture>
+</p>
+
+<details>
+<summary><b>⏱️ WakaTime coding stats</b></summary>
+
 <!--START_SECTION:waka-->
 
 ```txt
@@ -30,28 +101,12 @@ PHP                 88 hrs 15 mins        █▓░░░░░░░░░░�
 Vue.js              79 hrs 9 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.38 %
 Bash                63 hrs 38 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.13 %
 Python              54 hrs 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 %
-Blade Template      33 hrs 38 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.71 %
-Other               32 hrs 6 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.59 %
-Markdown            24 hrs 42 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.99 %
-YAML                12 hrs 58 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.05 %
-HTML                5 hrs 30 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 %
-Text                4 hrs 53 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 %
-Git Config          4 hrs 2 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 %
-Ruby                2 hrs 8 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 %
-XML                 1 hr 33 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 %
-Prisma              1 hr 27 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 %
-CSV                 1 hr 12 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 %
-CSS                 1 hr 9 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 %
 ```
 
 <!--END_SECTION:waka-->
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></p>
 
+</details>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=AbdulMalikMuzakir404&icon=0&color=9)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt=""/>
+</p>

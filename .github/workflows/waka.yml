@@ -24,4 +24,4 @@ jobs:
           SHOW_OS: true
           SHOW_PROJECTS: true
           SHOW_STATS: true
-          LANG_COUNT: 20
+          LANG_COUNT: 8
