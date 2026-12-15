@@ -55,7 +55,7 @@ I'm a software engineer from **Indonesia** 🇮🇩, currently at **MrScraper**.
 
 | | |
 |---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,php,dart,py,kotlin,bash" height="36" alt="TypeScript, JavaScript, PHP, Dart, Python, Kotlin, Bash"/> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,php,dart,py,go,rust,java,kotlin,bash" height="36" alt="TypeScript, JavaScript, PHP, Dart, Python, Go, Rust, Java, Kotlin, Bash"/> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,bun,laravel,kafka" height="36" alt="NestJS, Node.js, Express, Bun, Laravel, Kafka"/> |
 | **Frontend & mobile** | <img src="https://skillicons.dev/icons?i=vue,nuxtjs,nextjs,react,tailwind,flutter" height="36" alt="Vue, Nuxt, Next.js, React, Tailwind, Flutter"/> |
 | **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prisma,sqlite,firebase" height="36" alt="PostgreSQL, MySQL, Redis, Prisma, SQLite, Firebase"/> |
